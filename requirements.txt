@@ -45,7 +45,7 @@ oauth2_provider==0.0
 oauthlib==3.2.2
 openai==1.59.6
 packaging==24.2
-pillow==11.1.0
+pillow==13.0.0
 prompt_toolkit==3.0.48
 psycopg2-binary==2.9.10
 pycparser==2.22
